@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Plunder Bay Entertainment: Reef Runner, Jolly Rogue &amp; Cloud Dancer, free pirate games</title>
-<meta name="description" content="Three free pirate games from Plunder Bay Entertainment that play right in your browser: Reef Runner, one-button cartoon sailing; Jolly Rogue, a pixel-art run-and-gun; and Cloud Dancer, a painted steampunk airship shooter. No ads, no accounts, no tracking.">
+<title>Plunder Bay Entertainment: Salt Crown, Reef Runner, Jolly Rogue &amp; Cloud Dancer</title>
+<meta name="description" content="Pirate games from Plunder Bay Entertainment. Coming: Salt Crown, a role-playing rise to Pirate King. Free in your browser now: Reef Runner, one-button cartoon sailing; Jolly Rogue, a pixel-art run-and-gun; and Cloud Dancer, a painted steampunk airship shooter. No ads, no accounts, no tracking.">
 <meta name="theme-color" content="#0b3f73">
 <link rel="icon" type="image/png" sizes="32x32" href="plunder-bay-icon-32.png">
 <link rel="apple-touch-icon" href="plunder-bay-icon-180.png">
@@ -69,6 +69,16 @@
   .ports a { display: grid; justify-items: center; gap: .35rem; color: #fff; text-decoration: none; font: 800 1rem/1.2 var(--display); text-shadow: 0 2px 0 var(--ink); }
   .ports img { width: clamp(6.5rem, 18vw, 9.5rem); filter: drop-shadow(0 .5rem .7rem rgba(0,0,0,.4)); transition: transform .15s; }
   .ports a:hover img { transform: translateY(-.3rem) rotate(-2deg); }
+
+  /* ---------- the spotlight: the newest ship ---------- */
+  .spotlight { background: #000; color: var(--parch); text-align: center; padding: clamp(2rem, 5vw, 3.5rem) 0; border-bottom: 4px solid #c9952f; scroll-margin-top: 1rem; }
+  .spotlight .flag { margin: 0 0 .5rem; font: 800 .85rem/1.2 var(--sans); letter-spacing: .16em; text-transform: uppercase; color: var(--gold); }
+  .spotlight .logo { width: min(100%, 30rem); margin-inline: auto; }
+  .spotlight h2 { margin: .2rem 0 0; font: 700 clamp(1.5rem, 4vw, 2.2rem)/1.15 var(--body); color: var(--gold); }
+  .spotlight p.say { max-width: 40rem; margin: .8rem auto 0; }
+  .spotlight .shot { width: min(100%, 52rem); margin: 1.6rem auto 0; border: 3px solid #c9952f; border-radius: 10px; }
+  .spotlight .see { margin-top: 1.6rem; font: 800 1.15rem/1 var(--sans); color: var(--ink); text-decoration: none; padding: .95rem 1.8rem;
+    border-radius: 10px; background: linear-gradient(#ffe08a, #c9952f); box-shadow: 0 6px 0 #5a3d0c; }
 
   /* ---------- a game ---------- */
   .game { padding: clamp(3rem, 7vw, 5rem) 0; scroll-margin-top: 1rem; }
@@ -151,7 +161,7 @@
     /* a smaller harbour picture, framed on the ship, and the comparison fits the screen */
     .welcome { background: linear-gradient(to bottom, rgba(11,40,80,.05) 0, rgba(8,30,60,.6) 100%),
       var(--reef-deep) url(harbour-900.webp) 62% 40% / cover no-repeat; }
-    table { min-width: 0; font-size: .85rem; }
+    table { min-width: 34rem; font-size: .85rem; }
     th, td { padding: .55rem .4rem; }
     tbody th { width: 5.4rem; font-size: .8rem; }
     thead th { font-size: .85rem; }
@@ -162,11 +172,24 @@
 <body>
 <nav class="fleet" aria-label="All the games">
   <a class="fleet-home" href="./" aria-current="page"><img src="plunder-bay.webp" width="480" height="484" alt="">Plunder Bay Entertainment · All games</a>
+  <a href="salt-crown/">Salt Crown</a>
   <a href="reef-runner/">Reef Runner</a>
   <a href="jolly-rogue/">Jolly Rogue</a>
   <a href="cloud-dancer/">Cloud Dancer</a>
   <a href="beta/">Beta</a>
 </nav>
+
+<section class="spotlight" id="salt" aria-labelledby="salt-title">
+  <div class="wrap">
+    <p class="flag">In the spotlight · New, now in testing</p>
+    <img class="logo" src="salt-crown/logo.webp" width="800" height="533" alt="Salt Crown">
+    <h2 id="salt-title">Start as a deckhand. Take the crown.</h2>
+    <p class="say">A pirate role-playing game for iPhone and iPad: duels, sea fights, harbour assaults and
+      intrigue on the way to becoming Pirate King or Queen.</p>
+    <img class="shot" src="salt-crown/img/harbour.webp" width="1168" height="657" alt="Salt Crown: a harbour town under attack, seen from above.">
+    <a class="see" href="salt-crown/">See Salt Crown</a>
+  </div>
+</section>
 
 <header class="welcome">
   <div class="wrap">
@@ -176,6 +199,7 @@
       They play right here in your browser, on phones, tablets and computers, keep working with no
       signal once they've loaded, and have no ads, no accounts and no tracking.</p>
     <ul class="ports" aria-label="Jump to a game">
+      <li><a href="#salt"><img src="salt-crown/icon.webp" width="480" height="480" alt="" style="border-radius:22%">Salt Crown</a></li>
       <li><a href="#reef"><img src="logo-1024.webp" width="1024" height="1088" alt="">Reef Runner</a></li>
       <li><a href="#jolly"><img src="jolly-rogue/logo.png" width="480" height="443" alt="">Jolly Rogue</a></li>
       <li><a href="#cloud"><img src="cloud-dancer/logo.png" width="480" height="484" alt="">Cloud Dancer</a></li>
@@ -265,15 +289,15 @@
       <div class="compare">
         <table>
           <thead>
-            <tr><td></td><th scope="col"><a href="reef-runner/">Reef Runner</a></th><th scope="col"><a href="jolly-rogue/">Jolly Rogue</a></th><th scope="col"><a href="cloud-dancer/">Cloud Dancer</a></th></tr>
+            <tr><td></td><th scope="col"><a href="salt-crown/">Salt Crown</a></th><th scope="col"><a href="reef-runner/">Reef Runner</a></th><th scope="col"><a href="jolly-rogue/">Jolly Rogue</a></th><th scope="col"><a href="cloud-dancer/">Cloud Dancer</a></th></tr>
           </thead>
           <tbody>
-            <tr><th scope="row">Kind of game</th><td>One-button arcade sailing</td><td>Side-scrolling run-and-gun</td><td>Side-scrolling shooter</td></tr>
-            <tr><th scope="row">Controls</th><td>Tap to sail, one button to fire</td><td>D-pad, jump and fire</td><td>Drag to steer; the guns fire themselves</td></tr>
-            <tr><th scope="row">Look</th><td>Bright cartoon</td><td>Retro pixel art</td><td>Painted steampunk</td></tr>
-            <tr><th scope="row">Bosses</th><td>HMS Invincible</td><td>Four, one for each crew</td><td>Four, one for each sky</td></tr>
-            <tr><th scope="row">Make it yours</th><td>Chase your best score</td><td>Dress your pirate, pick a class and a pet</td><td>Paint your airship, pick a gun and a parrot</td></tr>
-            <tr><th scope="row">Good for</th><td>A quick game, for anyone</td><td>Platformer fans</td><td>Shoot-'em-up fans</td></tr>
+            <tr><th scope="row">Kind of game</th><td>Role-playing and strategy</td><td>One-button arcade sailing</td><td>Side-scrolling run-and-gun</td><td>Side-scrolling shooter</td></tr>
+            <tr><th scope="row">Controls</th><td>Touch, with a pad for duels</td><td>Tap to sail, one button to fire</td><td>D-pad, jump and fire</td><td>Drag to steer; the guns fire themselves</td></tr>
+            <tr><th scope="row">Look</th><td>Painted</td><td>Bright cartoon</td><td>Retro pixel art</td><td>Painted steampunk</td></tr>
+            <tr><th scope="row">Bosses</th><td>Rival pirate lords</td><td>HMS Invincible</td><td>Four, one for each crew</td><td>Four, one for each sky</td></tr>
+            <tr><th scope="row">Make it yours</th><td>Design your captain, build your fleet</td><td>Chase your best score</td><td>Dress your pirate, pick a class and a pet</td><td>Paint your airship, pick a gun and a parrot</td></tr>
+            <tr><th scope="row">Good for</th><td>A long career, with choices</td><td>A quick game, for anyone</td><td>Platformer fans</td><td>Shoot-'em-up fans</td></tr>
           </tbody>
         </table>
       </div>
@@ -281,7 +305,7 @@
       <div class="phone-play">
         <div>
           <h3>Play now, on anything</h3>
-          <p>Every game runs in the browser you already have. Open one and play; there's nothing to
+          <p>Reef Runner, Jolly Rogue and Cloud Dancer run in the browser you already have. Open one and play; there's nothing to
             download or sign up for.</p>
         </div>
         <div>
